@@ -39,7 +39,7 @@ A simple **CRUD-based REST API** built with **Spring Boot** and **MySQL** to man
 
 ```json
 {
-  "name": "Ankit",
+  "name": "Ambik",
   "role": "Developer",
   "department": "IT"
 }
